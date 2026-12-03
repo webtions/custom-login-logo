@@ -5,6 +5,10 @@
  * @package Themeist_CustomLoginLogo
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Handles admin settings and login logo customization.
  *
